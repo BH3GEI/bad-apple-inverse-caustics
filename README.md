@@ -20,7 +20,7 @@
 # python pack.py data/silfull 0 6570 full.bits
 python render.py full.bits 0 output
 ffmpeg -i output/video.mp4 -i data/audio.m4a -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -af apad -t 219 -movflags +faststart master.mp4
-python lens.py output/h-946.npy caustic-lens-frame-946.stl
+python lens.py output/h-300.npy caustic-lens-frame-300.stl
 ```
 
 ## 实体透镜

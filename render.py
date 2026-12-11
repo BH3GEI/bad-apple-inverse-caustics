@@ -49,7 +49,7 @@ def main():
             im=panel(idx,z,wall,loss)
             proc.stdin.write(im.tobytes())
             if j in pick:thumbs.append(cv2.resize(im,(640,360),interpolation=cv2.INTER_AREA))
-            if idx in (946,1080,1230):np.save(out/f'h-{idx}.npy',z)
+            if idx in (300,1145,5750):np.save(out/f'h-{idx}.npy',z)
             w.writerow([idx,optical,loss,z.max()*1000,corr,time.monotonic()-t])
             if j%25==0: print(idx,optical,loss,corr,flush=True)
     proc.stdin.close()
