@@ -17,7 +17,8 @@
 ```sh
 # 仓库内的 full.bits 包含完整的 6570 帧设计输入。
 # 如从 s_0000.png 等源文件重新打包，运行以下命令。
-# python pack.py data/silfull 0 6570 full.bits
+# python pack.py data/silfull 0 6570 raw.bits
+# python clean_masks.py raw.bits full.bits
 python render.py full.bits 0 output
 ffmpeg -i output/video.mp4 -i data/audio.m4a -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -af apad -t 219 -movflags +faststart master.mp4
 python lens.py output/h-300.npy caustic-lens-frame-300.stl
@@ -29,6 +30,6 @@ STL 按毫米解释。平底朝向平行光源，曲面朝向接收屏，平底�
 
 ## 文件与素材
 
-full.bits 按时间、行、列顺序保存 6570 张 320 × 240 单色目标图，每 8 像素高位在前打包，再用 zlib 压缩。光学渲染可直接使用这份数据。复现有声版本时，将《Bad Apple!! feat. nomico》的对应音轨置于 data/audio.m4a。原曲作曲为 ZUN，改编及演唱版本为 Alstroemeria Records、nomico。
+full.bits 按时间、行、列顺序保存 6570 张 320 × 240 单色目标图，每 8 像素高位在前打包，再用 zlib 压缩。左上角原素材角标在求解前通过邻域修复清除。光学渲染可直接使用这份数据。复现有声版本时，将《Bad Apple!! feat. nomico》的对应音轨置于 data/audio.m4a。原曲作曲为 ZUN，改编及演唱版本为 Alstroemeria Records、nomico。
 
 本项目的 Python 源码以 MIT 许可证提供。许可证适用范围为本项目编写的代码。剪影、音乐及相关原作权利归原权利人所有。

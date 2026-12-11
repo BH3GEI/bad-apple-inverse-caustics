@@ -1,0 +1,1 @@
+{"python": "3.13.18", "numpy": "2.4.6", "opencv": "4.14.0", "cupy": "14.0.1", "pillow": "13.0.0", "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers", "cuda_runtime": 13000, "cuda_driver": 13000, "gpu": "Tesla T4"}

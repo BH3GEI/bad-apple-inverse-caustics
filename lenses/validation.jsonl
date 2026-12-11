@@ -1,0 +1,3 @@
+{"file": "caustic-lens-frame-300.stl", "faces": 826880, "unique_vertices": 413442, "dimensions_mm": [80.0, 80.0, 4.184995651245117], "volume_mm3": 20960.054006351158, "edge_incidence_two": true, "oriented": true, "euler": 2}
+{"file": "caustic-lens-frame-1145.stl", "faces": 826880, "unique_vertices": 413442, "dimensions_mm": [80.0, 80.0, 3.1350319385528564], "volume_mm3": 16908.999095728, "edge_incidence_two": true, "oriented": true, "euler": 2}
+{"file": "caustic-lens-frame-5750.stl", "faces": 826880, "unique_vertices": 413442, "dimensions_mm": [80.0, 80.0, 3.912031888961792], "volume_mm3": 20410.602652923513, "edge_incidence_two": true, "oriented": true, "euler": 2}

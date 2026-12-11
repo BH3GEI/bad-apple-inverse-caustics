@@ -10,7 +10,7 @@ def caption(img,s,x,y,size,color=(212,221,225),thick=2):
 def panel(idx,z,wall,loss):
     im=np.full((1080,1920,3),(24,21,19),np.uint8)
     caption(im,'INVERSE CAUSTICS',56,82,1.8,(239,238,231),3)
-    caption(im,'BAD APPLE!!   /   OPTICAL STUDY 03',1118,77,1.03)
+    caption(im,'BAD APPLE!!   /   SNELL RAYTRACING',1118,77,1.03)
     cv2.line(im,(56,115),(1863,115),(82,90,89),2)
     caption(im,'01   SURFACE NORMALS',56,187,.95)
     caption(im,'02   REFRACTED LIGHT',752,187,.95)
